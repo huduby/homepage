@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>엄마를 만나러 가는 길</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <header>
+        <!-- 메인 네비게이션 컨테이너 -->
+        <nav id="side-menu" class="menu-container">
+            <ul class="menu-list">
+                <li><a href="#intro">작품 소개</a></li>
+                <li><a href="#char">등장 인물</a></li>
+                <li><a href="#journey">모리의 여정</a></li>
+                <li><a href="#recommend">추천 웹툰</a></li>
+            </ul>          
+            <!-- 메뉴를 끌고 나오는 캐릭터 버튼 -->
+            <div id="menu-trigger" class="character-wrapper">
+                <img src="/img/eia_1.png" alt="에이아 메뉴" class="menu_img" style="display:block;width:100%">
+            </div>
+        </nav>
+    </header>
+    <div class="main_img">
+        <img src="/img/mori_main.png" alt="메인 이미지" class="main_mori">
+        <img src="/img/main_title.png" alt="메인 타이틀 이미지" class="main_title">
+        <img src="/img/title.png" alt="메인 문구" class="main_content">
+    </div>
+    <main>
+        <section id="intro" class="content-section">
+            <div class="sub_title">작품 소개</div>
+            <div class="sub_content">
+                <div class="intro_img"><img src="/img/family.jpg" alt="가족 이미지"></div>
+                <div class="intro_text">
+                    <a class="title_link" href="https://comic.naver.com/webtoon/list?titleId=834369" target="_blank">엄마를 만나러 가는 길</a>
+                    <p style="padding:10px">고망 글.그림 | 네이버 화요 웹툰</p>
+                    <p style="padding-bottom:10px;">폐가에서 발견된 아이 '모리'는 구조대에 의해 보호소에서 눈을 뜬다.<br>
+    익숙하지 않은 생활에 적응하던 어느 날 생긴 후원자에게 조건 없는 사랑을 받고 자라는데..
+    친하게 지내던 친구가 엄마와 떠나고, '엄마'라는 존재가 있다는 걸 알게 된 아이는 생각한다.
+    '혹시 이 사람이... 나의 엄마가 아닐까?'<br>
+    모리의 멀고도 험한 엄마 만나러 가는 이야기.<br>
+    "생명체를 키우는 일은 언제나 어려운 일이며, 우리는 그들이 실수할 수 있는 존재임을 잊지 말아야 합니다."</p>
+                    <p class="tags">#가족</p><p class="tags">#감성적인</p><p class="tags">#모험</p>
+                    <p class="tags">#판타지</p><p class="tags">#무해한</p><p class="tags">#힐링</p>            
+                    <p class="tags">#제목을 클릭하면 모리를 만나러 갈 수 있어요.</p>     
+                </div>
+            </div>
+        </section>
+        <section id="char" class="content-section">
+            <div class="sub_title">등장 인물</div>       
+            <div class="character-grid">
+                <span><img src="/img/mori_pic.png" alt="모리그림" class="character-image mori_pic_img"></span>
+                <span class="character-item"><img src="/img/rider_1.png" alt="라이더" class="character-image rider_img"></span>
+                <span class="character-item"><img src="/img/mori_1.png" alt="모리" class="character-image mori_img"></span>
+                <span class="character-item"><img src="/img/miria_1.png" alt="미리아" class="character-image miria_img"></span>
+                <span class="character-item"><img src="/img/eia_1.png" alt="에이아" class="character-image eia_img"></span>
+                <div class="character-descriptions">
+                    <div class="character mori_desc" style="display:none"><h2>모리</h2>
+폐가에서 발견된 인간 아이.
+사랑을 모르던 모리는 처음으로 
+‘엄마’라는 존재를 알게 된 뒤,누군가의 가족이 되고 싶어 엄마를 만나러 길을 떠난다.</div>
+                    <div class="character rider_desc" style="display:none"><h2>라이더</h2>
+모리의 여정을 함께하는 인외 존재.
+무섭게 보이는 외형과 달리
+누구보다 다정하게 모리를 지켜준다.</div>
+                    <div class="character miria_desc" style="display:none"><h2>미리아</h2>
+모리를 조건 없이 품어준 후원자.
+낯설고 서툴지만,
+누구보다 진심으로 모리를 아끼는 존재..</div>
+                    <div class="character eia_desc" style="display:none"><h2>에이아</h2>
+모리의 여정을 함께하는 작은 안내자.
+조용하지만 누구보다 따뜻한 로봇 친구.</div>
+                </div>
+                <p class="click-guide">📢 캐릭터를 클릭하면 설명을 볼 수 있어요!</p>
+            </div>
+        </section>
+        <section id="journey" class="content-section">
+            <div class="sub_title">모리의 여정</div>
+            <div class="journey-layout">
+                <div class="journey-container">
+                    <div class="guide-text">📢 지도 위 동그란 포인트를 클릭해보세요!</div>
+                    <div class="point" id="pt1" onclick="showInfo(1)"></div>
+                    <div class="point" id="pt2" onclick="showInfo(2)"></div>
+                    <div class="point" id="pt3" onclick="showInfo(3)"></div>
+                    <div class="point" id="pt4" onclick="showInfo(4)"></div>
+                    <div class="point" id="pt5" onclick="showInfo(5)"></div>
+                    <div class="point" id="pt6" onclick="showInfo(6)"></div>
+                </div>
+                <div class="journey-side">
+                    <div id="journeyDefault" class="journey-style">
+                        <h2>모리의 여정이 시작됩니다</h2>
+                        <p>지도 위의 동그란 포인트를 클릭하면 모리가 지나온 장소의 이야기를 볼 수 있어요.</p>
+                        <img src="/img/모리_옆모습.png" class="journey-char">
+                    </div>
+                    <div id="infoCard" class="info-card">
+                        <h2 id="cardTitle">제목</h2>
+                        <p id="cardContent">내용</p>
+                        <div id="cardImgNote"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="recommend" class="content-section">
+            <div class="sub_title">추천 웹툰</div>
+            <div class="recommend-webtoon-section">             
+                <div class="recommend-menu-list">
+                    <button class="menu-btn active" category="romance">#로맨스</button>
+                    <button class="menu-btn" category="gag">#개그</button>
+                    <button class="menu-btn" category="fantasy">#먼치킨</button>
+                    <button class="menu-btn" category="thriller">#스릴러</button>
+                </div>                
+                <div class="gallery" id="gallery"></div>            
+            </div>
+            <p class="recommend-note">📢 제 취향을 바탕으로 고른 개인 추천 웹툰입니다.</p>  
+        </section>
+    </main>
+    <footer class="content-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>엄마를 만나러 가는 길</h3>
+                <p>모리의 작은 발걸음을 따라가는 웹툰 소개 페이지</p>
+            </div>
+            <div class="footer-links">
+                <a href="#intro">작품 소개</a>
+                <a href="#char">등장 인물</a>
+                <a href="#journey">모리의 여정</a>
+                <a href="#recommend">추천 웹툰</a>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            <p>
+                본 페이지는 웹툰 소개 및 학습 목적으로 제작되었습니다.
+                사용된 이미지의 저작권은 각 원 저작자와 제공 플랫폼에 있습니다.
+                저작권자의 요청이 있을 경우 관련 이미지는 즉시 수정 또는 삭제하겠습니다.
+            </p>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2026 On the Way to Meet Mom. All rights reserved.</p>
+        </div>
+    <script src="/style/script.js"></script>
+</body>
+</html>
