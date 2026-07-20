@@ -38,55 +38,55 @@ const chapterData = {
         title: '보육원 — "혹시 이 사람이 나의 엄마일까?"',
         content: '익숙치 않은 생활에 적응하던 어느날 후원자에게 받은 선물들을 보며 조건 없는 사랑을 경험하고,' +
                  '친구가 엄마와 떠나는 모습을 보며 자신의 후원자가 엄마일지도 모른다는 희망을 품고 엄마를 만나기 위해 길을 떠납니다.',
-        imgNote: '<div style="padding:10px"><img class="img_detail" src="/img/보육원1.png" width="300px">' + 
-                 '<img class="img_detail" src="/img/보육원2.png" width="290px">' + 
-                 '<img class="img_detail" src="/img/보육원3.png" width="280px">' + 
-                 '<img class="img_detail" src="/img/보육원4.png" width="280px"></div>'
+        imgNote: '<div style="padding:10px"><img class="img_detail" src="./img/보육원1.png" width="300px">' + 
+                 '<img class="img_detail" src="./img/보육원2.png" width="290px">' + 
+                 '<img class="img_detail" src="./img/보육원3.png" width="280px">' + 
+                 '<img class="img_detail" src="./img/보육원4.png" width="280px"></div>'
     },
     2: {
         title: '사막 — "엄마를 향한 첫 걸음"',
         content: '모리는 미지의 세계로 나아가며 사막을 지납니다. 이 구간은 작고 연약한 아이가 낯선 세계를 직접 건너는 모험의 시작이며,' + 
                 ' 그 곳에서 만난 라이더와 함께 엄마를 찾아서 떠나는 작은 발자국을 남깁니다.',
-        imgNote: '<div style="padding:20px"><img class="img_detail" src="/img/사막1.png" width="310px">' + 
-                 '<img class="img_detail" src="/img/라이더와첫만남.png" height="325px">' + 
-                 '<img class="img_detail" src="/img/사막2.png" width="280px">' + 
-                 '<img class="img_detail" src="/img/사막3.png" width="290px"></div>'
+        imgNote: '<div style="padding:20px"><img class="img_detail" src="./img/사막1.png" width="310px">' + 
+                 '<img class="img_detail" src="./img/라이더와첫만남.png" height="325px">' + 
+                 '<img class="img_detail" src="./img/사막2.png" width="280px">' + 
+                 '<img class="img_detail" src="./img/사막3.png" width="290px"></div>'
     },
     3: {
         title: '타운 — "낯선 세계에서 만난 사람들"',
         content: '라이더와 함께 도착한 타운. 모리는 세상의 다양한 존재를 접하며 여정을 확장하고 세상을 배우는 소중한 경험을 합니다.',
-        imgNote: '<div style="padding:10px"><img class="img_detail" src="/img/타운1.png" height="300px">' + 
-                 '<img class="img_detail" src="/img/타운4.png" height="300px">' +
-                 '<img class="img_detail" src="/img/타운3.png" height="300px">' +
-                 '<img class="img_detail" src="/img/타운5.png" width="300px">' +
-                 '<img class="img_detail" src="/img/타운6.png" width="300px"></div>'
+        imgNote: '<div style="padding:10px"><img class="img_detail" src="./img/타운1.png" height="300px">' + 
+                 '<img class="img_detail" src="./img/타운4.png" height="300px">' +
+                 '<img class="img_detail" src="./img/타운3.png" height="300px">' +
+                 '<img class="img_detail" src="./img/타운5.png" width="300px">' +
+                 '<img class="img_detail" src="./img/타운6.png" width="300px"></div>'
     },
     4: {
         title: '시티 — "미리아와 함께 머무는 시간"',
         content: '드디어 만난 후원자 미리아. 우여곡절 끝에 모리는 미리아,라이더, 다른 구성원들과 함께 평범하고 즐거운 일상을 경험합니다.' +
                 ' 처음엔 낯설어하지만, 따뜻한 관심 속에서 모리는 새로운 가족을 발견하게 됩니다.',
-        imgNote: '<div style="padding:10px"><img class="img_detail" src="/img/시티가는길4.png" width="200px">' + 
-                 '<img class="img_detail" src="/img/저택.png" width="220px">' + 
-                 '<img class="img_detail" src="/img/첫만남.png" height="280px">' + 
-                 '<img class="img_detail" src="/img/저택2.png" width="320px">' + 
-                 '<img class="img_detail" src="/img/저택3.png" width="250px"></div>'
+        imgNote: '<div style="padding:10px"><img class="img_detail" src="./img/시티가는길4.png" width="200px">' + 
+                 '<img class="img_detail" src="./img/저택.png" width="220px">' + 
+                 '<img class="img_detail" src="./img/첫만남.png" height="280px">' + 
+                 '<img class="img_detail" src="./img/저택2.png" width="320px">' + 
+                 '<img class="img_detail" src="./img/저택3.png" width="250px"></div>'
     },
     5: {
         title: '심판자 — "진정한 가족이 무엇인가"',
         content: '심판자에게 진정한 보호자 자격이 있는지 판단받아야 했던 미리아.' + 
                  '"엄마를 찾는 여행"이 이제는 "진정한 가족이 무엇인가?"를 묻는 깊이 있는 이야기로 마무리됩니다.',
-        imgNote: '<div style="padding:30px"><img class="img_detail" src="/img/심판자.jpg" width="220px">' + 
-                 '<img class="img_detail" src="/img/심판자2.png" width="300px">' + 
-                 '<img class="img_detail" src="/img/엄마1.png" width="250px">' + 
-                 '<img class="img_detail" src="/img/집으로1.png" width="250px"></div>'
+        imgNote: '<div style="padding:30px"><img class="img_detail" src="./img/심판자.jpg" width="220px">' + 
+                 '<img class="img_detail" src="./img/심판자2.png" width="300px">' + 
+                 '<img class="img_detail" src="./img/엄마1.png" width="250px">' + 
+                 '<img class="img_detail" src="./img/집으로1.png" width="250px"></div>'
     },
     6: {
         title: '폐건물 — "전쟁 고아"',
         content: '내전으로 인해 전쟁 고아가 된 아이 모리. 야생 동물에 의해 길러졌지만 구조대에 의해 보호소로 옮겨지게 됩니다.',
-        imgNote: '<div style="padding:30px 30px"><img class="img_detail" src="/img/폐건물1.png" width="300px">' + 
-                 '<img class="img_detail" src="/img/폐건물3.png" width="300px">' + 
-                 '<img class="img_detail" src="/img/폐건물2.png" width="300px">' + 
-                 '<img class="img_detail" src="/img/폐건물4.png" width="300px"></div>'        
+        imgNote: '<div style="padding:30px 30px"><img class="img_detail" src="./img/폐건물1.png" width="300px">' + 
+                 '<img class="img_detail" src="./img/폐건물3.png" width="300px">' + 
+                 '<img class="img_detail" src="./img/폐건물2.png" width="300px">' + 
+                 '<img class="img_detail" src="./img/폐건물4.png" width="300px"></div>'        
     }    
 };
 
